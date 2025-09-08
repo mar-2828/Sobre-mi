@@ -1,0 +1,52 @@
+:root {
+  --primary-color: rgb(104, 160, 195); /* Color principal de Bootstrap */
+  --secondary-color: #e973cd; /* Color secundario de Bootstrap */
+  --custom-grey: #e6e7e7; /*Gris claro para fondos */
+  --custom-pink: #e3bde7; /* Rosa claro claro para fondos de tarjetas */
+  --custom-white: white; /* Texto barra de nav */
+  --custom-black: black; /* Texto*/
+}
+
+.custom-navbar {
+  background-color: var(--primary-color);
+}
+
+body {
+  background-color: var(--custom-grey);
+}
+
+.nombre-personalizado {
+    color: var(--secondary-color);
+    font-family: "Libertinus Keyboard";
+}
+
+.descripcion-peronalizada {
+    color: var(--custom-black);
+    font-family: "Epunda Slab";
+}
+
+.btn-contacto:hover {
+  background-color: var(--primary-color); /* Color de fondo al pasar el mouse */
+  color: var(--custom-black); /* Color del texto al pasar el mouse */
+  border-color: var(--primary-color); /* Color del borde al pasar el mouse */
+  font-family: "Epunda Slab";
+}
+
+.tarjeta-habilidades {
+  background-color: var(--custom-pink);
+    font-family: "Epunda Slab";
+}
+
+.modal-header {
+  background-color: var(--primary-color);
+  font-family: "Epunda Slab";
+}
+
+.modal-title {
+  color: var(--custom-black);
+   font-family: "Epunda Slab";
+}
+
+.mb-4 {
+    background-color: var(--primary-color);
+}

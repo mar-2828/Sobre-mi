@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Mariana IP </title>
+    <!-- Enlace del CDN de Boostrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Libertinus+Keyboard&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" type="image/png" href="../img/mundo (1).png">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg custom-navbar">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">MP</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre mí</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Mi experiencia
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="https://mexico.generation.org/">Trabajo</a></li>
+                            <li><a class="dropdown-item" href="https://goynmexico.org/">Voluntariado</a></li>
+                            <li><a class="dropdown-item" href="https://technolatinas.org/">Comunidades</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- PRIMERA FILA DEL GRID SECCIÓN PRINCIPAL-->
+        <div class="row align-items-center">
+            <!-- columna 1-->
+            <div class="col-md-6 text-center">
+                <h1 class="display-4 fw-bold"><span class=" nombre-personalizado"> Soy Mariana Islas Pavana</span></h1>
+                <!-- my es una utilidad de espaciado significa que el margin se aplicará al eje vertical (y), o sea arriba y abajo-->
+                <p class="lead my-3 descripcion-peronalizada"> Desarrolladora web y Scrum Master con formación en optimización de procesos</p>
+                <button type="button" class="btn btn-outline-secondary btn-contacto" data-bs-toggle="modal"
+                    data-bs-target="#contactModal">Contacto</button>
+            </div>
+            <!-- columna 2-->
+            <div class="col-md-6 mt-4">
+                <img src="../img/1756262675543.jpg" class="img-fluid rounded-circle"
+                    alt=" Fotografía de Mariana Islas vistiendo un saco blanco, blusa negro">
+            </div>
+        </div>
+
+        <!-- SEGUNDA FILA DEL GRID SECCIÓN DE LAS TARJETAS-->
+
+        <div class="row my-5">
+            <!-- columna #1 - Tarjeta de habilidades técnicas-->
+
+            <div class="col">
+                <div class="card tarjeta-habilidades" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"><strong>Habilidades técnicas</strong></h5>
+                    </div>
+                    <ul class="list-group list-group-flush lista-personalizada">
+                        <li class="list-group-item">HTML | CSS | BOOTSTRAP <span
+                                class="badge bg-primary">Frontend</span></li>
+                        <li class="list-group-item">JAVA | SPRING <span class="badge bg-success">Backend</span></li>
+                        <li class="list-group-item">SQL | MongoDB <span class="badge bg-info">Bases de datos</span></li>
+                    </ul>
+                    <div class="card-body">
+                        <a href="#" class="card-link">Aquí puedes ver mis certificados</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- columna #2 - Tarjeta de experiencia-->
+
+            <div class="col">
+                <div class="card tarjeta-habilidades" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"> <strong>Experiencia</strong></h5>
+                        <h6 class="card-subtitle mb-2 text-body-secondary">Profesional y académica.</h6>
+                        <p class="card-text">Profesional en tecnología y optimización de proyectos, asi como gestión de
+                            proyectos.
+                        </p>
+                        <a href="#" class="card-link">Conoce mis proyectos</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- columna #3 - Tarjeta de habilidades blandas-->
+
+            <div class="col">
+                <div class="card tarjeta-habilidades" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 class="card-title"><strong>Habilidades blandas</strong></h5>
+                    </div>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">Comunicación asertiva</li>
+                        <li class="list-group-item">Trabajo en equipo</li>
+                        <li class="list-group-item">Liderazgo</li>
+                    </ul>
+                    <div class="card-body">
+                        <a href="#" class="card-link">Aquí puedes ver mis certificados</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">Detalles de Contacto</h5>
+                    <button type="button" class="btn btn-outline-secondary" data-bs-toggle="modal"
+                        data-bs-target="#contactModal">¡Contáctame!</button>
+                </div>
+                <div class="modal-body">
+                    <p>¡Contáctame para más información o propuestas de trabajo!</p>
+                    <p><strong>Email:</strong> marianna.islas18@gmail.com</p>
+                    <p><strong>Teléfono:</strong> +52 775 185 7102</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <footer class="text-center text-white py-3">
+        <div class="container">
+            <section class="mb-4">
+                <a class="btn btn-outline-light btn-floating m-1"
+                    href="https://www.linkedin.com/in/mariana-islas-pavana/" role="button"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a class="btn btn-outline-light btn-floating m-1" href="https://github.com/mar-2828" role="button"><i
+                        class="fab fa-github"></i></a>
+            </section>
+            <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+                © 2025 Mariana Islas Pavana:
+                <a class="text-white" href="#">marianaisfavale.com</a>
+            </div>
+        </div>
+    </footer>
+</body>
